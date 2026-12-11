@@ -1,0 +1,2 @@
+DOOM FITNESS — iPhone web app
+Extract this ZIP. Upload the contents of the doom_fitness folder to a static HTTPS host (for example GitHub Pages). Open the hosted index.html in Safari, then Share > Add to Home Screen. Launch once online to cache files. Keep the app visible during workouts. Voice depends on device support; offline voice is not guaranteed. Routines/history are local to the browser/app. No hosting or iPhone testing has been performed. Local Files preview may not execute JavaScript.
